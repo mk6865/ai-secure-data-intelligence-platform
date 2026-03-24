@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Secure Data Intelligence Platform</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-box">
+        <div class="logo">AI Secure Data Intelligence Platform</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#upload">Upload</a>
+            <a href="#result">Result</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container">
+        <h1>Secure Data and Log Analysis</h1>
+        <p>
+            Analyze text and log files to detect sensitive information,
+            risky patterns, and security-related issues.
+        </p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>About Project</h2>
+        <p>
+            This platform scans user input and uploaded files to detect emails,
+            phone numbers, passwords, API keys, tokens, suspicious logs,
+            stack traces, and other security risks.
+        </p>
+    </div>
+</section>
+
+<section class="upload-section" id="upload">
+    <div class="container">
+        <h2>Analyze Text</h2>
+
+        <div class="card">
+            <label for="inputType">Input Type</label>
+            <select id="inputType">
+                <option value="TEXT">TEXT</option>
+                <option value="LOG">LOG</option>
+                <option value="CHAT">CHAT</option>
+                <option value="SQL">SQL</option>
+                <option value="FILE">FILE</option>
+            </select>
+
+            <label for="textContent">Enter Content</label>
+            <textarea id="textContent" placeholder="Paste your content here"></textarea>
+
+            <div class="options">
+                <label><input type="checkbox" id="textMask" checked> Mask Data</label>
+                <label><input type="checkbox" id="textBlockHighRisk" checked> Block High Risk</label>
+                <label><input type="checkbox" id="textLogAnalysis"> Log Analysis</label>
+            </div>
+
+            <button id="analyzeTextBtn">Analyze Text</button>
+        </div>
+
+        <h2 class="top-space">Upload File</h2>
+
+        <div class="card">
+            <label for="fileInput">Select File (.txt, .log)</label>
+            <input type="file" id="fileInput" accept=".txt,.log">
+
+            <div class="options">
+                <label><input type="checkbox" id="fileMask" checked> Mask Data</label>
+                <label><input type="checkbox" id="fileBlockHighRisk" checked> Block High Risk</label>
+                <label><input type="checkbox" id="fileLogAnalysis" checked> Log Analysis</label>
+            </div>
+
+            <button id="uploadFileBtn">Upload and Analyze</button>
+        </div>
+    </div>
+</section>
+
+<section class="result-section" id="result">
+    <div class="container">
+        <h2>Analysis Result</h2>
+        <div id="resultWrapper" class="result-box">
+            <p>No result yet. Please analyze text or upload a file.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 AI Secure Data Intelligence Platform | Hackathon Project</p>
+    </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
